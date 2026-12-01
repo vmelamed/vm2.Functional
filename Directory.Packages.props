@@ -38,5 +38,6 @@
     <!-- ===>>> end shared content -->
 
     <ItemGroup Label="Repository Specific">
+        <!-- ADD THE VERSIONS OF THE REPOSITORY SPECIFIC PACKAGES HERE: -->
     </ItemGroup>
 </Project>
