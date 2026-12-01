@@ -13,7 +13,7 @@
 
 ### Fixed
 
-- update conventions for async handling and error management [skip ci]
+- update conventions for async handling and error management
 - change the MinVerDefaultPreReleaseIdentifiers to preview.0; separate artifacts output layout settings with a comment
 - instead of examples/*.lock.json -> examples/packages.lock.json
 - remove remove_traps
@@ -26,8 +26,8 @@
 - add first programming constructs and enhance error handling
 - update Copilot instructions and adjust package project path in CI.yaml
 - remove unused Map and Bind methods from NoneType, enhance Option struct with equality operators and tests
-- enhance conventions for instance and extension methods [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
+- enhance conventions for instance and extension methods
+- update conventions to include interface honesty and AI co-authorship guidelines
 - minor cosmetic changes in the tests
 - enhance XML documentation for Result<T> to clarify type constraints and usage
 - Add comprehensive tests for Option and Result monads
